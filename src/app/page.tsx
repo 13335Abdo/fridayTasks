@@ -123,7 +123,7 @@ export default function Page() {
 
       <h2>صورة توضيحية</h2>
       <img
-        src="https://via.placeholder.com/300x200.png?text=HTML+Lesson"
+        src="https://th.bing.com/th/id/OSK.904f6763f7cb44f4aeb9cf33af6d1e7f?r=0&o=7rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
         alt="صورة توضيحية لـ HTML"
         width={300}
         height={200}
